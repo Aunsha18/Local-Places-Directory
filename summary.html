@@ -1,0 +1,22 @@
+
+{% extends "base.html" %}
+{% block title %}Analytics · Local Places{% endblock %}
+{% block content %}
+<div class="page-intro"><p class="eyebrow">DIRECTORY INSIGHTS</p><h1>Know your <span>neighbourhood.</span></h1><p class="hero-copy">A quick overview of the places stored in your local directory.</p></div>
+<div class="summary-cards">
+  <div class="summary-card"><small>TOTAL PLACES</small><strong>{{ total }}</strong><span>Across all categories</span></div>
+  <div class="summary-card"><small>AVERAGE DISTANCE</small><strong>{{ average_distance }} <em>km</em></strong><span>From reference point</span></div>
+  <div class="summary-card"><small>AVERAGE RATING</small><strong>{{ average_rating }} <em>/ 5</em></strong><span>Directory-wide rating</span></div>
+</div>
+<div class="analytics-grid">
+  <section class="white-panel"><h3>Status overview</h3><p class="muted">Current status of saved places</p>
+  {% for status, count in statuses.items() %}
+    <div class="bar-line"><div><span>{{ status }}</span><b>{{ count }}</b></div><div class="bar-track"><div class="bar-fill {{ status|lower }}" style="width: {{ (count / total * 100) if total else 0 }}%"></div></div></div>
+  {% endfor %}
+  </section>
+  <section class="white-panel"><h3>Places by category</h3><p class="muted">How your directory is distributed</p>
+  {% if categories %}{% for category, count in categories.items() %}<div class="category-line"><span class="category-dot"></span><span>{{ category }}</span><strong>{{ count }}</strong></div>{% endfor %}{% else %}<p>No data yet.</p>{% endif %}
+  </section>
+</div>
+<div class="export-row"><a href="{{ url_for('index') }}">← Back to directory</a><span></span><a href="{{ url_for('export_csv') }}">↓ Export CSV</a><a href="{{ url_for('export_json') }}">↓ Export JSON</a></div>
+{% endblock %}

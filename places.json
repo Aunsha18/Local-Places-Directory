@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "City Central Library",
+    "category": "Education",
+    "address": "Abids, Hyderabad",
+    "distance_km": 2.4,
+    "rating": 4.6,
+    "status": "Open",
+    "notes": "Quiet study spaces and books"
+  },
+  {
+    "id": 2,
+    "name": "NTR Gardens",
+    "category": "Park",
+    "address": "Necklace Road, Hyderabad",
+    "distance_km": 5.1,
+    "rating": 4.3,
+    "status": "Open",
+    "notes": "Public garden and recreation"
+  },
+  {
+    "id": 3,
+    "name": "Apollo Pharmacy",
+    "category": "Healthcare",
+    "address": "Himayatnagar, Hyderabad",
+    "distance_km": 3.2,
+    "rating": 4.1,
+    "status": "Open",
+    "notes": "Pharmacy and health essentials"
+  },
+  {
+    "id": 4,
+    "name": "Metro Rail Station",
+    "category": "Transport",
+    "address": "Ameerpet, Hyderabad",
+    "distance_km": 4.0,
+    "rating": 4.4,
+    "status": "Open",
+    "notes": "Metro connectivity"
+  },
+  {
+    "id": 5,
+    "name": "Osmania University",
+    "category": "Education",
+    "address": "Amberpet, Hyderabad",
+    "distance_km": 7.8,
+    "rating": 4.5,
+    "status": "Open",
+    "notes": "University campus"
+  },
+  {
+    "id": 6,
+    "name": "Community Sports Ground",
+    "category": "Sports",
+    "address": "Tarnaka, Hyderabad",
+    "distance_km": 6.3,
+    "rating": 4.0,
+    "status": "Maintenance",
+    "notes": "Outdoor sports facility"
+  }
+]
